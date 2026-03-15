@@ -1,0 +1,44 @@
+# ── Virtual environments ──────────────────────────────────────────────────────
+research/
+.venv/
+venv/
+env/
+ENV/
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Data / generated files ────────────────────────────────────────────────────
+data/
+*.wav
+*.mp3
+*.flac
+*.ogg
+
+# ── Model weights & checkpoints ───────────────────────────────────────────────
+*.keras
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# ── OS / editor artefacts ─────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Logs & temporary files ────────────────────────────────────────────────────
+*.log
+*.tmp
+*.swp
+*.swo
